@@ -59,7 +59,7 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 <ul>
 <li>I tuoi dati stanno sul tuo iPhone e nel tuo iCloud. Noi non li vediamo: non abbiamo server per i tuoi dati e non c'è nessun account da creare.</li>
 <li>Quello che metti in un US lo vedono solo le persone che inviti.</li>
-<li>La chat è cifrata end-to-end: non la può leggere nessun altro, nemmeno Apple o noi.</li>
+<li>La chat e le notifiche sono cifrate end-to-end: non le può leggere nessun altro, nemmeno Apple o noi.</li>
 <li>Claude, l'intelligenza artificiale di Anthropic, si usa solo se lo attivi tu, con la tua chiave e dopo aver dato il permesso.</li>
 <li>Niente pubblicità, niente statistiche sull'uso, niente tracciamento.</li>
 <li>Riceviamo dati solo se ci scrivi tu, per esempio un'email o una segnalazione.</li>
@@ -105,8 +105,10 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 </ul>
 <p>Come per qualsiasi pagina web, questi servizi ricevono l'indirizzo IP del tuo telefono. Se nelle impostazioni dell'iPhone hai scelto di condividere le analisi con gli sviluppatori, Apple ci può mostrare statistiche aggregate e rapporti sugli arresti anomali, senza dati che ti identificano.</p>
 
-<h2>7. Calendario, notifiche e foto</h2>
-<p>Se lo permetti, l'app scrive i vostri programmi in un calendario del tuo iPhone, ti manda promemoria e avvisi dei messaggi nuovi (creati sul telefono) e salva nelle tue foto quello che scegli dalla chat. Le foto da mandare le scegli dal selettore di iOS: l'app non legge la tua libreria.</p>
+<h2>7. Calendario, notifiche, FaceTime e foto</h2>
+<p>Se lo permetti, l'app scrive i vostri programmi in un calendario del tuo iPhone, ti manda promemoria e salva nelle tue foto quello che scegli dalla chat. Le foto da mandare le scegli dal selettore di iOS: l'app non legge la tua libreria.</p>
+<p><b>Notifiche.</b> Quando qualcuno dei tuoi US scrive o aggiunge qualcosa, il suo iPhone lascia per te un piccolo avviso nel database pubblico di iCloud dell'app. Dentro c'è solo un indirizzo anonimo, da cui non si risale a te, e un testo cifrato end-to-end che possono aprire solo i tuoi dispositivi: anche chi l'ha mandato sta nella parte cifrata. Apple consegna la notifica e il tuo iPhone la apre; né noi né Apple possiamo leggerla. Su iCloud restano leggibili solo i dati tecnici, come un codice anonimo dell'account che ha creato l'avviso e l'ora. L'avviso viene cancellato dopo circa un giorno. Nel tuo profilo di ogni US, che vedono solo le persone di quell'US, ci sono il tuo indirizzo per gli avvisi e quali avvisi hai spento.</p>
+<p><b>FaceTime.</b> Il numero o l'email che scegli dalla rubrica per chiamare una persona resta solo sul tuo iPhone: non va su iCloud e non lo vede nessun altro. La rubrica la apre iOS, quindi l'app vede solo il contatto che scegli. La chiamata la fa FaceTime di Apple.</p>
 
 <h2>8. Quando ci scrivi</h2>
 <p>Se ci mandi un'email, anche da «Scrivici» o «Segnala» nell'app, riceviamo quello che contiene: il tuo indirizzo email, il testo e gli eventuali allegati. Con «Segnala», l'email contiene il messaggio che hai scelto di segnalare (testo o immagine), la data e la versione dell'app; la vedi e la mandi tu.</p>
@@ -130,7 +132,7 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 <p>US è pensata per chi ha almeno 16 anni. Le funzioni di Claude richiedono un account Anthropic, che i termini di Anthropic riservano ai maggiorenni.</p>
 
 <h2>14. Sicurezza</h2>
-<p>I dati in iCloud sono protetti dalle misure di sicurezza di Apple. La chat è sempre cifrata end-to-end. La chiave di Claude resta nel portachiavi del telefono.</p>
+<p>I dati in iCloud sono protetti dalle misure di sicurezza di Apple. La chat e le notifiche sono sempre cifrate end-to-end. La chiave di Claude resta nel portachiavi del telefono.</p>
 
 <h2>15. Modifiche</h2>
 <p>Se cambiamo questa informativa aggiorniamo la data in alto; se cambia qualcosa di importante, lo diciamo anche nell'app.</p>
